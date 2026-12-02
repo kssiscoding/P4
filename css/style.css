@@ -1,0 +1,748 @@
+
+/* DEVELOPER: Kumpal Shah,
+  IS117-003, Fall 2026 */
+
+
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
+:root {
+    --cyan: #79d9f2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0b1228;
+    color: #edf2ff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   2. NAVIGATION
+========================================= */
+
+.site-nav {
+    background: #050a1af7;
+    border-bottom: 1px solid #ffffff1a;
+    padding: 0.9rem 0;
+}
+
+.navbar-brand {
+    letter-spacing: 0.2px;
+}
+
+.navbar .nav-link {
+    color: #d7def1 !important;
+    margin-left: 0.6rem;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--cyan) !important;
+}
+
+.dropdown-menu {
+    background: #101d3b;
+    border: 1px solid #354365;
+}
+
+.dropdown-item {
+    color: #eaf0ff;
+}
+
+.dropdown-item:hover {
+    background: #26365d;
+    color: white;
+}
+
+
+/* =========================================
+   3. HOMEPAGE HERO
+========================================= */
+
+.hero-home {
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(5,10,27,.92), rgba(9,17,43,.55)),
+        url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1800&q=90')
+        center/cover;
+    padding: 100px 0;
+}
+
+.hero-home h1 {
+    font-size: clamp(2.7rem, 7vw, 5.5rem);
+    font-weight: 800;
+    line-height: 1.08;
+    margin: 0.5rem 0 1.2rem;
+}
+
+.hero-home h1 span {
+    color: var(--cyan);
+}
+
+.mycolors {
+     color: var(--cyan);
+}
+.hero-home .lead {
+    max-width: 720px;
+    color: #d6def1;
+}
+
+.var1,
+.card-kicker {
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--cyan);
+}
+
+.btn-space {
+    background: linear-gradient(100deg, #7661df, #3e9ed1);
+    border: 0;
+    color: white;
+    padding: 0.75rem 1.35rem;
+    border-radius: 30px;
+    font-weight: 700;
+}
+
+.btn-space:hover {
+    color: white;
+    filter: brightness(1.5);
+}
+
+
+/* =========================================
+   4. HOMEPAGE TOPIC CARDS
+========================================= */
+
+.section-heading h2 {
+    font-weight: 800;
+}
+
+.section-heading p:not(.var1) {
+    color: #b8c3dc;
+}
+
+.topic-card {
+    background: #121e3b;
+    color: #edf2ff;
+    border: 1px solid #29395f;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.topic-card:hover {
+    transform: translateY(-5px);
+    border-color: #8270e9;
+}
+
+.topic-card img {
+    height: 190px;
+    object-fit: cover;
+}
+
+.topic-card .card-body {
+    padding: 1.4rem;
+}
+
+.topic-card .card-title {
+    font-weight: 700;
+    margin: 0.35rem 0;
+}
+
+.topic-card .card-text {
+    color: #bdc8df;
+}
+
+.card-link,
+.text-link {
+    color: var(--cyan);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.card-link:hover,
+.text-link:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+
+/* =========================================
+   5. NEWSLETTER
+========================================= */
+
+.newsletter-band {
+    background: linear-gradient(110deg, #25245b, #174d70);
+}
+
+.newsletter-band h2 {
+    font-weight: 800;
+}
+
+.newsletter-band p:not(.var1) {
+    color: #d4e1f5;
+}
+
+
+/* =========================================
+   6. INTERIOR PAGE HERO
+========================================= */
+
+.page-hero {
+    padding: 76px 0 66px;
+    background:
+        radial-gradient(ellipse at 75% 20%, #283b75 0, transparent 48%),
+        linear-gradient(120deg, #101b3c, #090f24);
+    border-bottom: 1px solid #273657;
+}
+
+.page-hero h1 {
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    font-weight: 800;
+    margin: 0.4rem 0;
+}
+
+.page-hero .lead {
+    max-width: 850px;
+    color: #c7d2e9;
+}
+
+.feature-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 1px solid #35466d;
+    box-shadow: 0 15px 40px #0005;
+}
+
+
+/* =========================================
+   7. INFORMATION CARDS
+========================================= */
+
+.info-card {
+    padding: 1.7rem;
+    background: #121e3b;
+    border: 1px solid #2b3a60;
+    border-radius: 15px;
+}
+
+.info-card h2 {
+    font-size: 1.35rem;
+    font-weight: 750;
+    margin: 0.6rem 0;
+}
+
+.info-card p {
+    color: #c0cbe0;
+    margin: 0;
+}
+
+
+/* =========================================
+   8. FORMS AND SUBMISSION PANELS
+========================================= */
+
+.submission-panel,
+.form-panel {
+    background: #121e3b;
+    border: 1px solid #2b3a60;
+    border-radius: 18px;
+    padding: clamp(1.3rem, 3vw, 2.2rem);
+}
+
+.submission-panel {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.form-control,
+.form-select {
+    background: #0b142d;
+    border: 1px solid #405174;
+    color: #f2f5ff;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: #0b142d;
+    color: white;
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 0.2rem #79d9f233;
+}
+
+.form-control::placeholder {
+    color: #8795b3;
+}
+
+.form-label,
+.form-check-label {
+    color: #e4eafa;
+}
+
+.form-note {
+    color: var(--cyan);
+}
+
+
+/* =========================================
+   9. RESOURCES AND TERMS
+========================================= */
+
+.resource-link {
+    padding: 1.1rem 0;
+    border-bottom: 1px solid #34415f;
+}
+
+.resource-link h3 {
+    font-size: 1.15rem;
+    font-weight: 750;
+}
+
+.resource-link p,
+.terms-note p {
+    color: #bdc8df;
+    margin-bottom: 0.35rem;
+}
+
+.resource-link a {
+    color: var(--cyan);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.terms-note {
+    background: #121e3b;
+    padding: 1rem 1.2rem;
+    border-radius: 12px;
+}
+
+.terms-note h3 {
+    font-size: 1rem;
+}
+
+
+/* =========================================
+   10. FOOTER
+========================================= */
+
+.site-footer {
+    background: #050a18;
+    border-top: 1px solid #293653;
+    padding: 1.5rem 0;
+    color: #aeb9d0;
+    font-size: 0.9rem;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+.site-footer a {
+    color: #cbd7ee;
+    text-decoration: none;
+    margin-left: 1.1rem;
+}
+
+.site-footer a:hover {
+    color: var(--cyan);
+}
+
+
+/* =========================================
+   11. DESKTOP HOMEPAGE SPLIT LAYOUT
+========================================= */
+
+@media (min-width: 992px) {
+
+    .homePage {
+        display: grid;
+        grid-template-columns: 38% 62%;
+        grid-template-rows: auto minmax(580px, auto) auto auto;
+        min-height: 100vh;
+    }
+
+    /* Navigation across the top */
+
+    .homePage .site-nav {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        padding: 5px 0;
+    }
+
+    /* Hero on the left */
+
+    .homePage .hero-home {
+        grid-column: 1;
+        grid-row: 2;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        height: 100%;
+        min-height: 580px;
+        padding: 30px 15px;
+
+        background-size: cover;
+        background-position: center;
+        text-align: center;
+    }
+
+    .homePage .hero-home h1 {
+        font-size: 2.3rem;
+        line-height: 1.2;
+        margin-bottom: 12px;
+    }
+
+    .homePage .hero-home .lead {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        margin-bottom: 12px;
+    }
+
+    .homePage .hero-home .btn-space {
+        margin-top: 8px;
+    }
+
+    /* Make main content sections grid items */
+
+    .homePage main {
+        display: contents;
+    }
+
+    /* Cards on the right */
+
+    .homePage main > section.container {
+        grid-column: 2;
+        grid-row: 2;
+
+        width: 100%;
+        max-width: none;
+
+        padding: 15px 18px;
+        align-self: center;
+    }
+
+    /* Card section heading */
+
+    .homePage .section-heading {
+        margin-bottom: 12px;
+    }
+
+    .homePage .section-heading h2 {
+        font-size: 1.5rem;
+        margin-bottom: 4px;
+    }
+
+    .homePage .section-heading p:not(.var1) {
+        font-size: 0.8rem;
+        margin-bottom: 2 px;
+    }
+
+    .homePage .section-heading .var1 {
+        font-size: 0.7rem;
+        margin-bottom: 1.5px;
+    }
+
+    /* Two columns and three rows */
+
+    .homePage .row.g-4 {
+        --bs-gutter-x: 12px;
+        --bs-gutter-y: 10px;
+    }
+
+    .homePage .row.g-4 > div {
+        flex: 0 0 50%;
+        width: 50%;
+    }
+
+    /* Compact cards */
+
+    .homePage .topic-card {
+        height: 100%;
+    }
+
+    .homePage .topic-card .card-img-top {
+        width: 100%;
+        height: 75px;
+        object-fit: cover;
+    }
+
+    .homePage .topic-card .card-body {
+        padding: 7px 9px;
+    }
+
+    .homePage .topic-card .card-kicker {
+        font-size: 0.62rem;
+        margin-bottom: 2px;
+    }
+
+    .homePage .topic-card .card-title {
+        font-size: 0.95rem;
+        margin-bottom: 3px;
+    }
+
+    .homePage .topic-card .card-text {
+        font-size: 0.72rem;
+        line-height: 1.2;
+        margin-bottom: 3px;
+
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .homePage .topic-card .card-link {
+        font-size: 0.72rem;
+    }
+
+    /* Newsletter below both columns */
+
+    .homePage .newsletter-band {
+        grid-column: 1 / -1;
+        grid-row: 3;
+        padding: 18px 0;
+    }
+
+    /* Footer at the bottom */
+
+    .homePage .site-footer {
+        grid-column: 1 / -1;
+        grid-row: 4;
+    }
+}
+
+
+/* =========================================
+   12. TABLET AND MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 991.98px) {
+
+    /* Restore normal stacked layout */
+
+    .homePage {
+        display: block;
+    }
+
+    .homePage main {
+        display: block;
+    }
+
+    .homePage .hero-home {
+        height: auto;
+        min-height: 0;
+        padding: 45px 15px;
+    }
+
+    .homePage main > section.container {
+        width: 100%;
+        padding: 35px 15px;
+    }
+
+    .homePage .topic-card .card-img-top {
+        height: 130px;
+        object-fit: cover;
+    }
+}
+
+
+/* =========================================
+   13. SMALL PHONE ADJUSTMENTS
+========================================= */
+
+@media (max-width: 767.98px) {
+
+    .submission-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-image {
+        height: 260px;
+    }
+
+    .site-footer a {
+        display: inline-block;
+        margin: 0.5rem 0.8rem 0 0;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+    }
+}
+
+/* =========================================
+   INTERIOR PAGE SPLIT-SCREEN LAYOUT
+   Applies to Introduction, Planets, Moon,
+   Eclipses, Research, and Contact pages.
+========================================= */
+
+@media (min-width: 992px) {
+
+    body:has(.page-hero) {
+        display: grid;
+        grid-template-columns: 38% 62%;
+        grid-template-rows: auto minmax(0, 1fr) auto;
+
+        height: 100vh;
+        height: 100svh;
+        min-height: 600px;
+        overflow: hidden;
+    }
+
+    /* Navigation across the top */
+    body:has(.page-hero) > .site-nav {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        padding: 5px 0;
+    }
+
+    /* Left-side introduction panel */
+    body:has(.page-hero) > .page-hero {
+        grid-column: 1;
+        grid-row: 2;
+
+        display: flex;
+        align-items: center;
+
+        height: 100%;
+        min-height: 0;
+        padding: 30px !important;
+
+        background:
+            radial-gradient(
+                circle at 20% 20%,
+                rgba(71, 124, 190, 0.2),
+                transparent 45%
+            ),
+            linear-gradient(
+                145deg,
+                #101d38,
+                #080d1b
+            );
+
+        border-right: 1px solid #273657;
+        border-bottom: none;
+    }
+
+    body:has(.page-hero) .page-hero .container {
+        width: 100%;
+    }
+
+    body:has(.page-hero) .page-hero h1 {
+        font-size: clamp(2rem, 3vw, 3.2rem);
+    }
+
+    body:has(.page-hero) .page-hero .lead {
+        font-size: 0.95rem;
+    }
+
+    /* Right-side content panel */
+    body:has(.page-hero) > main {
+        grid-column: 2;
+        grid-row: 2;
+
+        min-width: 0;
+        min-height: 0;
+        height: 100%;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        padding: 15px 20px;
+    }
+
+    /* Keep Bootstrap containers fitted to the panel */
+    body:has(.page-hero) main > .container {
+        max-width: 100%;
+        padding-top: 15px !important;
+        padding-bottom: 15px !important;
+    }
+
+    /* Images */
+    body:has(.page-hero) .feature-image {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+    }
+
+    /* Content cards */
+    body:has(.page-hero) .info-card {
+        padding: 1rem;
+    }
+
+    body:has(.page-hero) .info-card h2 {
+        font-size: 1.1rem;
+    }
+
+    /* Forms and research submission panel */
+    body:has(.page-hero) .submission-panel,
+    body:has(.page-hero) .form-panel {
+        padding: 1.2rem;
+    }
+
+    body:has(.page-hero) .submission-panel {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    /* Footer across the bottom */
+    body:has(.page-hero) > .site-footer {
+        grid-column: 1 / -1;
+        grid-row: 3;
+    }
+}
+
+
+/* =========================================
+   TABLET AND MOBILE LAYOUT
+   Return to the original stacked design.
+========================================= */
+
+@media (max-width: 991.98px) {
+
+    body:has(.page-hero) {
+        display: block;
+        height: auto;
+        min-height: 100vh;
+        overflow: visible;
+    }
+
+    body:has(.page-hero) > .page-hero {
+        display: block;
+        height: auto;
+        min-height: 0;
+        padding: 45px 15px !important;
+    }
+
+    body:has(.page-hero) > main {
+        display: block;
+        height: auto;
+        overflow: visible;
+        padding: 20px 0;
+    }
+
+    body:has(.page-hero) .feature-image {
+        height: 260px;
+    }
+
+    body:has(.page-hero) .submission-panel {
+        grid-template-columns: 1fr;
+    }
+}
